@@ -96616,8 +96616,8 @@ h.push(B.cG)
 h.push(B.oj)
 return A.ahO(A.hU(h,f,B.J9,B.am),B.l,g.gE7())},
 anx(){var s,r,q,p,o,n,m,l,k=null,j=A.aH9(new A.cV(Date.now(),0,!1))
-if(j<13)s="Buenos d\xedas"
-else s=j<21?"Buenas tardes":"Buenas noches"
+if(j>=6&&j<13)s="Buenos d\xedas"
+else s=j>=13&&j<21?"Buenas tardes":"Buenas noches"
 for(r=this.as,q=r.length,p=k,o=0;o<r.length;r.length===q||(0,A.A)(r),++o){n=r[o]
 m=n.h(0,"id")
 m=m==null?k:J.a9(m)
