@@ -43,8 +43,12 @@
     },
 
     suscribir: function (clavePublica) {
+      if (Notification.permission === 'denied') {
+        return Promise.reject(new Error('permiso_bloqueado'));
+      }
       return Notification.requestPermission().then(function (permiso) {
-        if (permiso !== 'granted') throw new Error('permiso_denegado');
+        if (permiso === 'denied') throw new Error('permiso_bloqueado');
+        if (permiso !== 'granted') throw new Error('permiso_sin_respuesta');
         return registro();
       }).then(function (reg) {
         return reg.pushManager.getSubscription().then(function (actual) {
