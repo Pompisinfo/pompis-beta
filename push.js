@@ -92,33 +92,30 @@
 })();
 
 // ---------------------------------------------------------------------------
-// Navegación entre pestañas con la URL (pompis.es/#panales) y el botón "atrás".
+// Enlaces directos a pestañas: pompis.es/#panales, #toallitas, #cuidado, #bebe.
+// Solo se reescribe la dirección (replaceState, conservando el estado de Flutter):
+// el historial y el botón "atrás" los sigue gestionando Flutter.
 // ---------------------------------------------------------------------------
 (function () {
   var PESTANAS = ['inicio', 'panales', 'toallitas', 'cuidado', 'bebe'];
-  var alVolver = null;
+  // Se lee antes de que Flutter arranque y reescriba la dirección.
+  var hashInicial = (location.hash || '').replace('#', '').replace('/', '').toLowerCase();
 
   window.pompisNav = {
     pestanaInicial: function () {
-      var h = (location.hash || '').replace('#', '').toLowerCase();
-      return PESTANAS.indexOf(h);
+      var i = PESTANAS.indexOf(hashInicial);
+      hashInicial = '';
+      return i;
     },
     ir: function (i) {
       var nombre = PESTANAS[i] || 'inicio';
-      if (location.hash === '#' + nombre) return;
-      // Inicio sin #, para no ensuciar la dirección principal.
       var destino = nombre === 'inicio' ? location.pathname + location.search : '#' + nombre;
-      history.pushState({ pompisPestana: i }, '', destino);
+      if ((location.pathname + location.search + location.hash) === destino ||
+          location.hash === '#' + nombre) return;
+      try { history.replaceState(history.state, '', destino); } catch (e) {}
     },
-    alVolver: function (cb) { alVolver = cb; }
+    alVolver: function () { /* el "atrás" lo gestiona Flutter */ }
   };
-
-  window.addEventListener('popstate', function () {
-    if (!alVolver) return;
-    var h = (location.hash || '').replace('#', '').toLowerCase();
-    var i = PESTANAS.indexOf(h);
-    alVolver(i < 0 ? 0 : i);
-  });
 
   // Flutter cambia el idioma de la página a inglés al arrancar: lo dejamos en español.
   var html = document.documentElement;
