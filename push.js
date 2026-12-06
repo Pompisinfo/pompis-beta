@@ -90,3 +90,39 @@
     }
   };
 })();
+
+// ---------------------------------------------------------------------------
+// Navegación entre pestañas con la URL (pompis.es/#panales) y el botón "atrás".
+// ---------------------------------------------------------------------------
+(function () {
+  var PESTANAS = ['inicio', 'panales', 'toallitas', 'cuidado', 'bebe'];
+  var alVolver = null;
+
+  window.pompisNav = {
+    pestanaInicial: function () {
+      var h = (location.hash || '').replace('#', '').toLowerCase();
+      return PESTANAS.indexOf(h);
+    },
+    ir: function (i) {
+      var nombre = PESTANAS[i] || 'inicio';
+      if (location.hash === '#' + nombre) return;
+      // Inicio sin #, para no ensuciar la dirección principal.
+      var destino = nombre === 'inicio' ? location.pathname + location.search : '#' + nombre;
+      history.pushState({ pompisPestana: i }, '', destino);
+    },
+    alVolver: function (cb) { alVolver = cb; }
+  };
+
+  window.addEventListener('popstate', function () {
+    if (!alVolver) return;
+    var h = (location.hash || '').replace('#', '').toLowerCase();
+    var i = PESTANAS.indexOf(h);
+    alVolver(i < 0 ? 0 : i);
+  });
+
+  // Flutter cambia el idioma de la página a inglés al arrancar: lo dejamos en español.
+  var html = document.documentElement;
+  new MutationObserver(function () {
+    if (html.lang !== 'es') html.lang = 'es';
+  }).observe(html, { attributes: true, attributeFilter: ['lang'] });
+})();
