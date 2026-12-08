@@ -52,10 +52,16 @@
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
-  <noscript>
+  <div id="pompis-enlaces" style="font-family:system-ui,sans-serif;color:#5D4037;max-width:760px;margin:24px auto;padding:0 16px">
     <h1>Pompis · Comparador de pañales y toallitas por precio por unidad</h1>
-    <p><a href="/panales/">Pañales más baratos por talla</a> · <a href="/toallitas/">Toallitas más baratas</a> · <a href="/privacidad.html">Aviso legal y privacidad</a></p>
-  </noscript>
+    <p>Compara cada día el precio real por pañal y por toallita en Mercadona, Amazon y más tiendas.</p>
+    <nav aria-label="Comparativas">
+      <p><a href="/panales/">Pañales más baratos por talla</a> · <a href="/panales/talla-1/">Pañales talla 1</a> · <a href="/panales/talla-2/">Pañales talla 2</a> · <a href="/panales/talla-3/">Pañales talla 3</a> · <a href="/panales/talla-4/">Pañales talla 4</a> · <a href="/panales/talla-5/">Pañales talla 5</a> · <a href="/panales/talla-6/">Pañales talla 6</a></p>
+      <p><a href="/panales/dodot/">Pañales Dodot</a> · <a href="/panales/deliplus/">Pañales Deliplus (Mercadona)</a> · <a href="/panales/huggies/">Pañales Huggies</a></p>
+      <p><a href="/toallitas/">Toallitas más baratas</a> · <a href="/privacidad.html">Aviso legal y privacidad</a></p>
+    </nav>
+  </div>
+  <script>window.addEventListener("flutter-first-frame",function(){var e=document.getElementById("pompis-enlaces");if(e)e.style.display="none";});</script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
