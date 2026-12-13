@@ -28,6 +28,34 @@
       });
   }
 
+  // Android/Chrome: guarda el aviso de instalación para lanzarlo con un botón.
+  var avisoInstalar = null;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    avisoInstalar = e;
+  });
+
+  window.pompisInstalar = {
+    // 'instalada' | 'ios' | 'android' | 'otro' (ordenador u otros)
+    estado: function () {
+      var instalada = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
+        navigator.standalone === true;
+      if (instalada) return 'instalada';
+      var ua = navigator.userAgent;
+      if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios';
+      if (/android/i.test(ua)) return 'android';
+      return 'otro';
+    },
+    puedeInstalarDirecto: function () { return avisoInstalar !== null; },
+    instalar: function () {
+      if (!avisoInstalar) return Promise.resolve('no');
+      var e = avisoInstalar;
+      avisoInstalar = null;
+      e.prompt();
+      return e.userChoice.then(function (r) { return r && r.outcome === 'accepted' ? 'si' : 'no'; });
+    }
+  };
+
   window.pompisPush = {
     soportado: function () {
       return 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
