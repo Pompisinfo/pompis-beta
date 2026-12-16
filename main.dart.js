@@ -28841,6 +28841,7 @@ if(s.length===0)return null
 return B.d.bk(s,"amazon")?"\ud83d\ude9a Vendido y enviado por Amazon":"\ud83d\ude9a Env\xedo seg\xfan el vendedor de Amazon"}if(B.d.n(r,"farmaciamarket"))return"\ud83d\ude9a 24/48 h \xb7 gratis desde 70 \u20ac (si no, 3,90 \u20ac)"
 if(B.d.n(r,"vi and vi")||B.d.n(r,"vi&vi"))return"\ud83d\ude9a 24/48 h \xb7 gratis desde 59,90 \u20ac (si no, 3,90 \u20ac)"
 if(B.d.n(r,"mercadona"))return"\ud83d\ude9a Desde el d\xeda siguiente \xb7 pedido m\xednimo 50 \u20ac"
+if(B.d.n(r,"aliexpress"))return"\ud83d\ude9a Env\xedo desde el extranjero \xb7 varios d\xedas (seg\xfan el vendedor)"
 return null},
 aT5(a){var s=a.h(0,"tienda")
 return B.d.n(J.a3(s==null?"":s).toLowerCase(),"amazon")},
