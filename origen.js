@@ -21,7 +21,12 @@
   // Clasifica el origen: primero ?utm_source=…, si no, la web de la que viene.
   function clasificar(params, ref) {
     var utm = (params.get("utm_source") || params.get("src") || "").toLowerCase();
-    if (utm) return utm.replace(/[^a-z0-9_\-]/g, "").slice(0, 30) || "otro";
+    if (utm) {
+      utm = utm.replace(/[^a-z0-9_\-]/g, "").slice(0, 30) || "otro";
+      // Instagram y Facebook añaden por su cuenta utm_source=ig / fb.
+      var alias = { ig: "instagram", insta: "instagram", fb: "facebook", wa: "whatsapp", tt: "tiktok" };
+      return alias[utm] || utm;
+    }
     if (params.get("fbclid")) return "facebook";
     if (params.get("gclid")) return "google_anuncios";
     var h = "";
