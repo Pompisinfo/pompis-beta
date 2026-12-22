@@ -3,6 +3,9 @@
 // la página de entrada y tiempos. Se guarda en la tabla «eventos» de Supabase.
 (function () {
   if (window.pompisOrigen) return;
+  // Robots (Google, herramientas de prueba…) no cuentan como visitas.
+  var ua = navigator.userAgent || "";
+  if (navigator.webdriver || /bot|crawl|spider|slurp|google-inspectiontool|lighthouse|headless|preview|facebookexternalhit|whatsapp|python|curl/i.test(ua)) return;
   var SUPA = "https://gaokdumpodqzllpskmjb.supabase.co/rest/v1/eventos";
   var CLAVE = "sb_publishable_RDSmDVuGBOcILwR0-agLTA_6nXx8XOF";
   var t0 = Date.now();
@@ -55,7 +58,8 @@
   try { sessionStorage.setItem("pompisOrigen", JSON.stringify(datos)); } catch (e) {}
 
   var movil = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) ? "movil" : "escritorio";
-  var esApp = !!document.querySelector('script[src="flutter_bootstrap.js"]');
+  // La app vive en la portada; el resto son páginas de tallas, guías, etc.
+  var esApp = location.pathname === "/" || location.pathname === "/index.html";
   var pagina = recortar(location.pathname, 40);
 
   function enviar(tipo, extra) {
