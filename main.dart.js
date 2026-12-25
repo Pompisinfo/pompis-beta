@@ -85943,7 +85943,7 @@ if(a)c.y=A.q(t.N,t.UX)
 s=t.jl
 r=A.b([],s)
 q=c.y.h(0,b)
-if(q==null)q=B.iT
+if(q==null)q=B.iS
 p=A.q(t.T,t.UX)
 o=c.y.gcf()
 n=o.fh(o)
@@ -85962,8 +85962,8 @@ if(j){r=A.b([],s)
 i=c.y
 i.toString
 q=i.h(0,h.gfg())
-if(q==null)q=B.iT}else{r=B.iT
-q=B.iT}l=h
+if(q==null)q=B.iS}else{r=B.iS
+q=B.iS}l=h
 continue}if(j){i=h.b
 i=i==null?b:i.ga1W()
 j=i===!0}else j=!1
@@ -97869,7 +97869,7 @@ return A.u($async$vD,r)},
 Qz(){var s,r=this,q=null,p=r.c
 p.toString
 s=r.ay
-A.b8F(p,new A.asH(r),r.gal9(),A.b([B.TX,new A.fL(r.x,q,q,"\ud83e\udd1d","Sin trampas","Ordenamos siempre por el precio real de cada pa\xf1al. Ninguna tienda ni marca paga por salir arriba. T\xf3calo para ver c\xf3mo funciona Pompis."),new A.fL(r.w,q,q,"\ud83c\udfc6","El mejor pa\xf1al de hoy","El m\xe1s barato por pa\xf1al para tu talla. Un toque y vas a la tienda."),new A.fL(r.y,q,q,"\ud83d\udc76","Elige su talla","Cambia la talla y todo se actualiza al momento. Desliza para ver tambi\xe9n las tallas \xab+\xbb (3+, 4+, 5+, 6+) y la 7."),new A.fL(r.z,q,q,"\ud83d\udcb0","Lo que ahorras","Tu ahorro estimado al mes y cu\xe1ntos pa\xf1ales comparamos."),new A.fL(r.Q,q,q,"\ud83d\udd14","Avisos de bajada","Te llega una notificaci\xf3n al m\xf3vil cuando baja de precio."),new A.fL(r.as,q,q,"\ud83d\udcc9","Han bajado esta semana","Aqu\xed ves los pa\xf1ales de tu talla y las toallitas que han bajado de precio estos d\xedas."),new A.fL(r.CW,q,q,"\ud83d\udcac","P\xe1saselo a otros padres","Con un toque se abre WhatsApp con el enlace a Pompis, listo para enviar."),new A.fL(r.at,q,1,"\ud83d\udd0e","Filtra a tu gusto","Por talla, marca, modelo y tama\xf1o del pack \ud83d\udce6 (peque\xf1o, mediano o grande). Por ejemplo: solo Dodot Sensitive en pack peque\xf1o, para cuando va a cambiar de talla."),new A.fL(r.ax,q,q,"\ud83d\udcc8","Compara de verdad","Precio por unidad, no por paquete. Toca \xab\ud83d\udcc8 Ver historial\xbb para ver c\xf3mo ha cambiado su precio. Debajo ves \ud83d\ude9a cu\xe1nto tarda el env\xedo y desde cu\xe1nto es gratis. Ahora tambi\xe9n comparamos AliExpress (env\xedo desde fuera, tarda m\xe1s)."),new A.fL(s,3,3,"\ud83e\uddf4","Toallitas y cuidado","Tambi\xe9n comparamos toallitas y cremas del pa\xf1al, geles y champ\xfas: Mustela, Mitosyl, Suavinex, Weleda, ISDIN, Nenuco\u2026"),new A.fL(s,4,0,"\ud83c\udf7c","Mi Beb\xe9","Guarda su perfil y ver\xe1s siempre lo que le sirve."),new A.fL(r.ch,q,q,"\u2728","\xa1Listo!","Si quieres repasarlo, vuelve a ver este tour desde aqu\xed. Y abajo del todo, en Inicio, te contamos c\xf3mo funciona Pompis.")],t.sR))},
+A.b8F(p,new A.asH(r),r.gal9(),A.b([B.TX,new A.fL(r.x,q,q,"\ud83e\udd1d","Sin trampas","Ordenamos siempre por el precio real de cada pa\xf1al. Ninguna tienda ni marca paga por salir arriba. T\xf3calo para ver c\xf3mo funciona Pompis."),new A.fL(r.w,q,q,"\ud83c\udfc6","El mejor pa\xf1al de hoy","El m\xe1s barato por pa\xf1al para tu talla. Un toque y vas a la tienda."),new A.fL(r.y,q,q,"\ud83d\udc76","Elige su talla","Cambia la talla y todo se actualiza al momento. Desliza para ver tambi\xe9n las tallas \xab+\xbb (3+, 4+, 5+, 6+) y la 7."),new A.fL(r.z,q,q,"\ud83d\udcb0","Lo que ahorras","Tu ahorro estimado al mes y cu\xe1ntos pa\xf1ales comparamos."),new A.fL(r.Q,q,q,"\ud83d\udd14","Avisos de bajada","Te llega una notificaci\xf3n al m\xf3vil cuando baja de precio."),new A.fL(r.as,q,q,"\ud83d\udcc9","Han bajado esta semana","Aqu\xed ves los pa\xf1ales de tu talla y las toallitas que han bajado de precio estos d\xedas."),new A.fL(r.CW,q,q,"\ud83d\udcac","P\xe1saselo a otros padres","Con un toque se abre WhatsApp con el enlace a Pompis, listo para enviar."),new A.fL(r.at,q,1,"\ud83d\udd0e","Filtra a tu gusto","Por talla, marca, modelo y tama\xf1o del pack \ud83d\udce6 (peque\xf1o, mediano o grande). Por ejemplo: solo Dodot Sensitive en pack peque\xf1o, para cuando va a cambiar de talla."),new A.fL(r.ax,q,q,"\ud83d\udcc8","Compara de verdad","Precio por unidad, no por paquete. Toca \xab\ud83d\udcc8 Ver historial\xbb para ver c\xf3mo ha cambiado su precio. Debajo ves \ud83d\ude9a cu\xe1nto tarda el env\xedo y desde cu\xe1nto es gratis. Ahora tambi\xe9n comparamos AliExpress (env\xedo desde fuera, tarda m\xe1s)."),new A.fL(s,3,3,"\ud83e\uddf4","Toallitas y cuidado","Tambi\xe9n comparamos toallitas y cremas del pa\xf1al, geles y champ\xfas: Mustela, Mitosyl, Suavinex, Weleda, ISDIN, La Roche-Posay, Nenuco\u2026"),new A.fL(s,4,0,"\ud83c\udf7c","Mi Beb\xe9","Guarda su perfil y ver\xe1s siempre lo que le sirve."),new A.fL(r.ch,q,q,"\u2728","\xa1Listo!","Si quieres repasarlo, vuelve a ver este tour desde aqu\xed. Y abajo del todo, en Inicio, te contamos c\xf3mo funciona Pompis.")],t.sR))},
 ng(){var s=0,r=A.v(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g
 var $async$ng=A.w(function(a,b){if(a===1){o.push(b)
 s=p}for(;;)switch(s){case 0:h=$.cN().b
@@ -100587,25 +100587,26 @@ r=a.h(0,"marca")
 r=r==null?null:J.a2(r)
 if(r==null)r=""
 s=r.toLowerCase()
-r=A.bO("pa\xf1al|panal|culito|pasta al agua|pomada|irritac|eritema|1 ?2 ?3|mitosyl|cambio",!0,!1)
+r=A.bO("pa\xf1al|panal|culito|pasta al agua|pomada|irritac|eritema|1 ?2 ?3|mitosyl|cambio|cicaplast(?!.*lavant)",!0,!1)
 if(r.b.test(s))return"Pa\xf1al"
-r=A.bO("gel|champ|ba\xf1o|bano|jab[o\xf3]n|syndet|espuma",!0,!1)
+r=A.bO("gel|champ|ba\xf1o|bano|jab[o\xf3]n|syndet|espuma|lavant",!0,!1)
 if(r.b.test(s))return"Ba\xf1o"
 return"Hidratante"},
 af6(a){var s,r=a.h(0,"categoria")
 r=r==null?null:J.a2(r)
 s=B.d.ci(r==null?"":r)
 if(s!=="Cremas"&&s!=="Geles")return!1
-return B.c.n(B.iS,this.Ix(a))},
+return B.c.n(B.iT,this.Ix(a))},
 Ix(a){var s,r,q,p=a.h(0,"marca_comercial"),o=p==null?null:B.d.ci(J.a2(p))
 if(o==null)o=""
-if(B.c.n(B.iS,o))return o
+if(B.c.n(B.iT,o))return o
 p=a.h(0,"marca")
 p=p==null?null:J.a2(p)
 if(p==null)p=""
 s=p.toLowerCase()
-for(r=0;r<7;++r){q=B.iS[r]
+for(r=0;r<8;++r){q=B.iT[r]
 if(B.d.n(s,q.toLowerCase()))return q}if(B.d.n(s,"nutraisdin"))return"ISDIN"
+if(B.d.n(s,"roche posay"))return"La Roche-Posay"
 p=a.h(0,"tienda")
 p=p==null?null:J.a2(p)
 if(p==null)p=""
@@ -100621,7 +100622,7 @@ gaqo(){switch(this.d){case"Ba\xf1o":var s="Pronto tendremos geles de ba\xf1o de 
 break
 case"Hidratante":s="Pronto tendremos cremas y lociones hidratantes de beb\xe9"
 break
-default:s="Pronto tendremos cremas del pa\xf1al: Mitosyl, Mustela, Suavinex, ISDIN\u2026"
+default:s="Pronto tendremos cremas del pa\xf1al: Mitosyl, Mustela, Suavinex, ISDIN, La Roche-Posay\u2026"
 break}return s},
 Gr(a){return this.L(new A.aDl(this,a))},
 Ai(a){var s,r=a.h(0,"precio_pack"),q=r==null?a.h(0,"precio"):r
@@ -100671,7 +100672,7 @@ g=A.X(s)
 r=g.i("V<1,k>")
 q=new A.V(s,i.gal8(),r).fh(0)
 p=A.b(["Todas"],t.s)
-B.c.J(p,new A.at(B.iS,q.gjs(q),t.Hd))
+B.c.J(p,new A.at(B.iT,q.gjs(q),t.Hd))
 o=A.cc(["Todas"],t.N)
 o.J(0,new A.V(s,new A.aDv(),r).lT(0,new A.aDw()))
 n=A.T(o,o.$ti.c)
@@ -107462,7 +107463,6 @@ B.Qk=s([0.01932141,0.11916382,0.95034478],t.n)
 B.Oi=s([B.P6,B.OG,B.Qk],t.zg)
 B.rf=s([0,4,12,1,5,13,3,7,15],t.t)
 B.Ol=s([65533],t.t)
-B.iS=s(["Mitosyl","Mustela","Suavinex","Weleda","Nenuco","ISDIN","Deliplus"],t.s)
 B.a73=new A.hG(0,1)
 B.a78=new A.hG(0.5,1)
 B.a7b=new A.hG(0.5375,0.75)
@@ -107644,7 +107644,7 @@ B.PQ=s([],t.ER)
 B.a8P=s([],t.ss)
 B.PM=s([],t.H7)
 B.rn=s([],t.tc)
-B.iT=s([],t.jl)
+B.iS=s([],t.jl)
 B.PF=s([],t.wi)
 B.PH=s([],A.ay("H<kA<@>>"))
 B.mw=s([],t.AO)
@@ -107669,6 +107669,7 @@ B.Q3=s([B.D3,B.cN,B.nL],A.ay("H<oB>"))
 B.Q4=s([47,47,47,47,72,97,122,147],t.t)
 B.Q7=s(["Todos","Peque\xf1o","Mediano","Grande"],t.s)
 B.fS=s([B.dr,B.cx,B.hM,B.hN,B.kz],t.QP)
+B.iT=s(["Mitosyl","Mustela","Suavinex","Weleda","Nenuco","ISDIN","La Roche-Posay","Deliplus"],t.s)
 B.Oo=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
 B.Pz=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
 B.OC=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
