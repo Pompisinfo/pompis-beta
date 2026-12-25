@@ -100587,7 +100587,7 @@ r=a.h(0,"marca")
 r=r==null?null:J.a2(r)
 if(r==null)r=""
 s=r.toLowerCase()
-r=A.bO("pa\xf1al|panal|culito|pasta al agua|pomada|irritac|eritema|1 ?2 ?3|mitosyl|cambio|cicaplast(?!.*lavant)",!0,!1)
+r=A.bO("pa\xf1al|panal|culito|pasta al agua|pomada|irritac|eritema|1 ?2 ?3|mitosyl|\\bcambio|cicaplast(?!.*lavant)",!0,!1)
 if(r.b.test(s))return"Pa\xf1al"
 r=A.bO("gel|champ|ba\xf1o|bano|jab[o\xf3]n|syndet|espuma|lavant",!0,!1)
 if(r.b.test(s))return"Ba\xf1o"
